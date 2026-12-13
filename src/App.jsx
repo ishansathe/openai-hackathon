@@ -306,7 +306,7 @@ function BackPage({ back, step, title, desc, children, className = "" }) {
         </button>
         <section className="flow-card">
           {step && <p className="step-label">{step}</p>}
-          <h1>{title}</h1>
+          <h1 style={{marginBottom: "0.8rem"}}>{title}</h1>
           {desc && <p className="flow-description">{desc}</p>}
           {children}
         </section>
