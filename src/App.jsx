@@ -833,6 +833,7 @@ function NameConsumer({ number, setNumber, next, back }) {
           e.preventDefault();
           number.length > 5 && next();
         }}
+        style={{marginTop: "-0.75rem"}}
       >
         <label>Consumer number</label>
         <input
