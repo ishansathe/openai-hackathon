@@ -796,10 +796,13 @@ function CalculationModal({ close }) {
           <>
             <p>Enter your consumer password to view your billing history.</p>
             <label>Consumer password</label>
-            <input type="password" placeholder="Enter consumer password" />
+            <input type="password" placeholder="Enter consumer password" 
+              style={{marginRight: "1rem"}}
+            />
             <button
               className="primary-button"
               onClick={() => setUnlocked(true)}
+              style={{}}
             >
               View billing history
             </button>
