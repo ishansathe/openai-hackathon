@@ -462,6 +462,7 @@ function HistoryLogin({ number, setNumber, next, back }) {
           e.preventDefault();
           if (valid) next();
         }}
+        style={{marginTop: "-1rem"}}
       >
         <label>Consumer Number</label>
         <input
@@ -477,7 +478,9 @@ function HistoryLogin({ number, setNumber, next, back }) {
           type="password"
           placeholder="Enter password"
         />
-        <button className="primary-button" disabled={!valid}>
+        <button className="primary-button" disabled={!valid}
+          style={{marginTop: "1.45rem"}}
+        >
           Continue <ArrowRight size={18} />
         </button>
       </form>
