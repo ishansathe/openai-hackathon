@@ -802,7 +802,6 @@ function CalculationModal({ close }) {
             <button
               className="primary-button"
               onClick={() => setUnlocked(true)}
-              style={{}}
             >
               View billing history
             </button>
